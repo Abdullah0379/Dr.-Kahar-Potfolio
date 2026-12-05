@@ -67,4 +67,4 @@ app.put('/api/admin/chamber', auth, (req, res) => {
   save(d); res.json(d.chamber);
 });
 
-app.listen(PORT, () => console.log(`চালু: http://localhost:${PORT}  |  অ্যাডমিন: http://localhost:${PORT}/admin.html`));
+app.listen(process.env.PORT, () => console.log(`চালু: http://localhost:${PORT}  |  অ্যাডমিন: http://localhost:${PORT}/admin.html`));
